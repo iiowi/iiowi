@@ -10,7 +10,7 @@
 
 🪽 $${\color{#7c7b8e}\text{do not involve/associate me any drama please}}$$ 🪽
 
-`·.★·.·´¯`·.·★  ﹒𓂃 ⊹  ★·.·´¯`·.·★.·`
+
 
 ---
 
