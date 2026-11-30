@@ -10,7 +10,7 @@
 
 🪽 $${\color{#7c7b8e}\text{do not involve/associate me any drama please}}$$ 🪽
 
-₊˚☾ $${\color{#f2f4f8}\text{i block people who makes me uncomfortable or in dni}}$$ 
+₊˚☾ $${\color{#f2f4f8}\text{i block people who makes me uncomf}}$$ 
 
 ---
 
