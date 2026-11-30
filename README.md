@@ -46,6 +46,6 @@ $${\color{e4f1f1}\text{pfp not mine}}$$ ₍ᐢ.  ̫.ᐢ₎ ♡
 [@my-town](https://github.com) | [@iiowi-contributors](https://github.com)
 
 
-<img src="IMG_20261106_181804.jpg" width="270" alt="paper">
+<img src="f9784e41-9f70-4d90-909d-2ad5d7f474b0.jpeg" width="200" alt="paper">
 <br/><br/>
 
