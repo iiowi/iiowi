@@ -26,7 +26,8 @@
 ₊˚⊹ $${\color{#f2f4f8}\text{Basic criteria}}$$  
 ₊˚⊹ $${\color{#e4f1f1}\text{schemers/manipulative person}}$$  
 ₊˚⊹ $${\color{#7c7b8e}\text{highly toxic atitude}}$$  
-₊˚⊹ $${\color{#f2f4f8}\text{stealers}}$$  
+₊˚⊹ $${\color{#f2f4f8}\text{stealers}}$$ ₊˚⊹ $${\color{#f2f4f8}\text{groomers}}$$ ₊˚⊹ $${\color{#f2f4f8}\text{child pred}}$$  
+₊˚⊹ $${\color{#f2f4f8}\text{qwel supps}}$$ 
 
 ---
 
