@@ -1,6 +1,6 @@
 <div align="center">
 
-⋆˚✿˖° ─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ─── ⋆˚✿˖°
+─── ･ : .☽ .:  ─── 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F2F4F8&width=435&lines=hey+hey+hey!;boy+you+make++me;+jellyous+%E0%AD%A8%E0%AD%A7)](https://git.io/typing-svg)
 
@@ -35,7 +35,7 @@
 
 $${\color{#e4f1f1}\text{pfp not mine}}$$ ₍ᐢ.  ̫.ᐢ₎ ♡
 
-─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───
+ ─── ･: .☽ .. ───
 
 </div>
 
